@@ -4547,6 +4547,25 @@ Depiction: https://conbangtvlegacy.github.io/repo/depiction.html
 Icon: https://tomkidsrepo.cloud/CydiaIcon.png?v=2
 Name: Côn Bằng TV Legacy
 
+Package: vn.conbangtv.legacy
+Version: 0.6.6
+Architecture: iphoneos-arm
+Maintainer: Côn Bằng TV Legacy
+Installed-Size: 13496
+Depends: firmware (>= 5.0), uikittools
+Filename: package_repo_A1/vn.conbangtv.legacy_0.6.6_iphoneos-arm.deb
+Size: 6704892
+MD5sum: a1cd9fc1e96a9b995fa3a7165ecbe9b0
+SHA1: 11b70a8c02a5dc553fc889bbbe7c81a6295ca537
+SHA256: 14f184c2225e3ece34507bf2a440bb242d168a8d34968e767d3218d446ab807c
+Section: Multimedia
+Homepage: https://repo.caominh.net/conbangtv/
+Description: Xem phim tu nhieu trang phim, gom ve mot trang chu - Con Bang TV cho iPhone / iPad iOS 5 / iOS 6. Tu cap nhat, dong bo voi tivi.
+Author: Côn Bằng TV Legacy
+Depiction: https://conbangtvlegacy.github.io/repo/depiction.html
+Icon: https://tomkidsrepo.cloud/CydiaIcon.png?v=2
+Name: Côn Bằng TV Legacy
+
 Package: vn.dinhle.tweaks.saybye
 Version: 2.0.0-1+debug
 Architecture: iphoneos-arm
