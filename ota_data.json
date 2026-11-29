@@ -761,6 +761,13 @@
             "icon": "ota_apps/icons/com.melodis.soundhound.free_6.2.2.png",
             "plist": "ota_apps/com.melodis.soundhound.free_6.2.2.plist",
             "show_on_home": true
+        },
+        {
+            "name": "Côn Bằng TV Ver 0.6.6",
+            "version": "0.6.6",
+            "icon": "ota_apps/icons/vn.conbangtv.legacy_0.6.6.png",
+            "plist": "ota_apps/vn.conbangtv.legacy_0.6.6.plist",
+            "show_on_home": false
         }
     ],
     "Hệ thống": [
