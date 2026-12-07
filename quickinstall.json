@@ -123,5 +123,14 @@
     "added": "2026-12-07",
     "description": "Giao diện IOS 27 cho iOS 6 của tác giả Phạm Văn Ninh",
     "hidden": true
+  },
+  {
+    "name": "Cài tweak Giao diện IOS27 cho IOS6",
+    "package_id": "com.theme27forios6.tweak",
+    "version": "1.06",
+    "source_repo": "https://tomkidsrepo.cloud",
+    "color": "green",
+    "added": "2026-12-07",
+    "description": "Cai giao diện IOS27 cho IOS6 - Tác giả Phạm Văn Ninh"
   }
 ]
