@@ -69,7 +69,8 @@
     "source_repo": "https://tomkidsrepo.cloud",
     "ios_range": "iOS 6-8",
     "color": "green",
-    "added": "2026-09-30"
+    "added": "2026-09-30",
+    "hidden": true
   },
   {
     "name": "Cài Meta Bundle (Cydia) cho iOS 6",
