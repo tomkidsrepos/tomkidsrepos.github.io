@@ -101,7 +101,8 @@
     "source_repo": "https://tomkidsrepo.cloud",
     "color": "green",
     "added": "2026-11-10",
-    "description": "Cai Youtube 2.0 chay nen"
+    "description": "Cai Youtube 2.0 chay nen",
+    "hidden": true
   },
   {
     "name": "Cài tweak Euphora (Fix Spotifix)",
