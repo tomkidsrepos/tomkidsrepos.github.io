@@ -132,15 +132,5 @@
     "color": "green",
     "added": "2026-12-07",
     "description": "Cai giao diện IOS27 cho IOS6 - Tác giả Phạm Văn Ninh"
-  },
-  {
-    "name": "Cài các tweaks tùy biến cần thiết cho IOS 6 - Nghịch ngu hãy cài",
-    "package_id": "tomkids.mergedeb.ios6",
-    "version": "1.6",
-    "source_repo": "https://tomkidsrepo.cloud",
-    "color": "green",
-    "added": "2026-12-07",
-    "description": "Cài nhanh tổng hợp các tweak của nhiều tác giả nổi tiếng (Cao Minh; Phạm Văn Ninh; Thông Lê; ...): Theme IOS 27; Roza; DepWeather; Grammusic; Tubemini; Con Bang TV; Tiktak+; Fix FB; Fix AppStore; ....",
-    "note": "Tweak tổng hợp thập cẩm hầm bà làng của nhiều tác giả nên có thể gây xung đột, nghịch ngu thì hãy thử nhé. Không chịu trách nhiệm nếu gây lỗi :D"
   }
 ]
