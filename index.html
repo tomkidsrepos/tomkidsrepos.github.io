@@ -335,7 +335,11 @@ for iOS 5 • iOS 6 • iOS 7 • iOS 8 • iOS 9 • iOS 10
 <div style="background: linear-gradient(135deg, #0f172a, #1e3a8a); border-radius:18px; padding:20px; margin: 25px auto 15px auto; max-width: 460px; text-align:center; border:2px solid #3b82f6; box-shadow: 0 10px 30px rgba(37,99,235,0.35);">
     <span style="background:#ef4444; color:white; font-size:11px; font-weight:bold; padding:3px 10px; border-radius:12px; text-transform:uppercase; letter-spacing:1px;">Mới Ra Mắt</span>
     <h2 style="color:white; font-size:22px; margin:10px 0 6px 0;">TOMKIDS APPSTORE</h2>
-    <p style="color:#bfdbfe; font-size:13px; margin-bottom:16px;">Kho ứng dụng cài trực tiếp IPA, Nhạc chuông, Sách truyện, Hình nền cho iOS cổ</p>
+    <p style="color:#bfdbfe; font-size:13px; margin-bottom:12px;">Kho ứng dụng cài trực tiếp IPA, Nhạc chuông, Sách truyện, Hình nền cho iOS cổ</p>
+    <p style="color:#e9d5ff; font-size:12px; margin-bottom:16px; background:rgba(15,23,42,0.65); display:inline-block; padding:6px 12px; -webkit-border-radius:10px; border-radius:10px; border:1px dashed #a855f7;">
+        🌟 Tài khoản Khách (Tab Guest) — TK: <b style="color:#38bdf8;">Guest</b> • MK: <b style="color:#4ade80;">Tomkids</b>
+    </p>
+    <br>
     <a class="btn primary" id="btn-open-appstore" style="display:inline-block; padding:12px 28px; font-size:16px; background:#22c55e; border-radius:14px; text-decoration:none; font-weight:bold; box-shadow: 0 4px 15px rgba(34,197,94,0.4);" href="app/" onclick="return handleAppStoreClick(event);">
         🚀 MỞ TOMKIDS APPSTORE NGAY
     </a>
@@ -673,6 +677,13 @@ https://tomkidsrepo.cloud/
               <label style="display:block; font-size:12px; color:#cbd5e1; margin-bottom:4px; font-weight:bold;">Mật khẩu / Mã PIN:</label>
               <input type="password" id="auth-input-pass" placeholder="Nhập mật khẩu" style="width:100%; padding:9px 10px; -webkit-border-radius:8px; border-radius:8px; border:1px solid #475569; background:#0f172a; color:#fff; font-size:14px; -webkit-box-sizing:border-box; box-sizing:border-box;">
           </div>
+          <div style="background:#0f172a; border:1px dashed #a855f7; -webkit-border-radius:10px; border-radius:10px; padding:10px 12px; margin-bottom:14px; font-size:12px; line-height:1.5; color:#e2e8f0;">
+              <div style="color:#d8b4fe; font-weight:bold; margin-bottom:4px;">🌟 Hướng dẫn khách truy cập Tab Guest:</div>
+              <div>• TK: <b style="color:#38bdf8;">Guest</b> &nbsp;|&nbsp; MK: <b style="color:#4ade80;">Tomkids</b></div>
+              <div style="margin-top:6px;">
+                  <button type="button" onclick="document.getElementById('auth-input-user').value='Guest'; document.getElementById('auth-input-pass').value='Tomkids';" style="background:#581c87; color:#f3e8ff; border:1px solid #9333ea; -webkit-border-radius:6px; border-radius:6px; padding:4px 10px; font-size:11px; font-weight:bold; cursor:pointer;">⚡ Điền nhanh tài khoản Guest</button>
+              </div>
+          </div>
           <div id="auth-error-msg" style="display:none; color:#f87171; font-size:12px; margin-bottom:12px; text-align:center; font-weight:bold;"></div>
           <div style="display:flex; gap:10px;">
               <button type="button" onclick="closeAuthModal()" style="flex:1; padding:10px 0; background:#475569; color:#fff; border:none; -webkit-border-radius:10px; border-radius:10px; font-size:14px; font-weight:bold; cursor:pointer;">Đóng</button>
@@ -709,10 +720,22 @@ https://tomkidsrepo.cloud/
       }
 
       function handleAppStoreClick(e) {
-          // Kiểm tra xem máy đã có session đăng nhập hợp lệ chưa
-          var sessionUser = localStorage.getItem('appvn_auth_user');
+          // Dọn sạch phiên đăng nhập cũ ở localStorage
+          try {
+              localStorage.removeItem('appvn_auth_user');
+              localStorage.removeItem('appvn_username');
+          } catch(ex) {}
+
+          // Kiểm tra xem máy đã có phiên đăng nhập hợp lệ trong sessionStorage chưa
+          var sessionUser = null;
+          var lastActive = null;
+          try {
+              sessionUser = sessionStorage.getItem('appvn_auth_user');
+              lastActive = sessionStorage.getItem('appvn_session_active');
+          } catch(ex) {}
+
           if (sessionUser) {
-              return true; // Đã đăng nhập, cho phép chuyển trang bình thường
+              return true; // Đã đăng nhập trong phiên hiện tại, cho phép chuyển trang bình thường
           }
 
           if (e && e.preventDefault) e.preventDefault();
@@ -757,8 +780,13 @@ https://tomkidsrepo.cloud/
 
           loadAuthSettings(function(authData) {
               if (!authData || !authData.enabled) {
-                  localStorage.setItem('appvn_auth_user', uInput);
-                  localStorage.setItem('appvn_username', uInput);
+                  try {
+                      sessionStorage.setItem('appvn_auth_user', uInput);
+                      sessionStorage.setItem('appvn_username', uInput);
+                      sessionStorage.setItem('appvn_session_active', (new Date()).getTime().toString());
+                      localStorage.removeItem('appvn_auth_user');
+                      localStorage.removeItem('appvn_username');
+                  } catch(ex) {}
                   window.location.href = 'app/';
                   return;
               }
@@ -775,8 +803,13 @@ https://tomkidsrepo.cloud/
                       }
                       if (acc.password === pInput) {
                           matched = true;
-                          localStorage.setItem('appvn_auth_user', acc.username);
-                          localStorage.setItem('appvn_username', acc.username);
+                          try {
+                              sessionStorage.setItem('appvn_auth_user', acc.username);
+                              sessionStorage.setItem('appvn_username', acc.username);
+                              sessionStorage.setItem('appvn_session_active', (new Date()).getTime().toString());
+                              localStorage.removeItem('appvn_auth_user');
+                              localStorage.removeItem('appvn_username');
+                          } catch(ex) {}
                           window.location.href = 'app/';
                           return;
                       }
