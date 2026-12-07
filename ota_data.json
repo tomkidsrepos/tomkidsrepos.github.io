@@ -313,14 +313,22 @@
             "version": "1.2",
             "icon": "ota_apps/icons/com.chillingo.cuttherope_1.2.png",
             "plist": "ota_apps/com.chillingo.cuttherope_1.2.plist",
-            "show_on_home": false
+            "show_on_home": false,
+            "show_on_guest": true,
+            "custom_tabs": [
+                "GUEST"
+            ]
         },
         {
             "name": "Cờ Tướng",
             "version": "1.0",
             "icon": "ota_apps/icons/com.BHMedia.CoTuongVietNam_1.0.png",
             "plist": "ota_apps/com.BHMedia.CoTuongVietNam_1.0.plist",
-            "show_on_home": false
+            "show_on_home": false,
+            "show_on_guest": true,
+            "custom_tabs": [
+                "GUEST"
+            ]
         },
         {
             "name": "Earn to Die",
@@ -341,14 +349,22 @@
             "version": "1.6.0",
             "icon": "ota_apps/icons/com.subatomicstudios.Fieldrunners_1.6.0.png",
             "plist": "ota_apps/com.subatomicstudios.Fieldrunners_1.6.0.plist",
-            "show_on_home": false
+            "show_on_home": false,
+            "show_on_guest": true,
+            "custom_tabs": [
+                "GUEST"
+            ]
         },
         {
             "name": "Golden Miner",
             "version": "1.1",
             "icon": "ota_apps/icons/com.handcn.GoldMiner_1.1.png",
             "plist": "ota_apps/com.handcn.GoldMiner_1.1.plist",
-            "show_on_home": false
+            "show_on_home": false,
+            "show_on_guest": true,
+            "custom_tabs": [
+                "GUEST"
+            ]
         },
         {
             "name": "Granny",
@@ -390,21 +406,33 @@
             "version": "1.1.5",
             "icon": "ota_apps/icons/com.gameloft.NYNights_1.1.5.png",
             "plist": "ota_apps/com.gameloft.NYNights_1.1.5.plist",
-            "show_on_home": false
+            "show_on_home": false,
+            "show_on_guest": true,
+            "custom_tabs": [
+                "GUEST"
+            ]
         },
         {
             "name": "PAC-MAN",
             "version": "1.0.5",
             "icon": "ota_apps/icons/com.namconetworks.pacman_1.0.5.png",
             "plist": "ota_apps/com.namconetworks.pacman_1.0.5.plist",
-            "show_on_home": false
+            "show_on_home": false,
+            "show_on_guest": true,
+            "custom_tabs": [
+                "GUEST"
+            ]
         },
         {
             "name": "Pikachu",
             "version": "1.0",
             "icon": "ota_apps/icons/com.afoli.pikachu_1.0.png",
             "plist": "ota_apps/com.afoli.pikachu_1.0.plist",
-            "show_on_home": false
+            "show_on_home": false,
+            "show_on_guest": true,
+            "custom_tabs": [
+                "GUEST"
+            ]
         },
         {
             "name": "RiseOfGlory",
@@ -446,14 +474,22 @@
             "version": "1.1.0",
             "icon": "ota_apps/icons/mobi.smartad.stickmanjump_1.1.0.png",
             "plist": "ota_apps/mobi.smartad.stickmanjump_1.1.0.plist",
-            "show_on_home": true
+            "show_on_home": true,
+            "show_on_guest": true,
+            "custom_tabs": [
+                "GUEST"
+            ]
         },
         {
             "name": "StickMan Movies",
             "version": "1.0",
             "icon": "ota_apps/icons/co.cc.willsapps.stickmanmovies_1.0.png",
             "plist": "ota_apps/co.cc.willsapps.stickmanmovies_1.0.plist",
-            "show_on_home": false
+            "show_on_home": false,
+            "show_on_guest": true,
+            "custom_tabs": [
+                "GUEST"
+            ]
         }
     ],
     "Công Cụ": [
@@ -619,7 +655,11 @@
             "name": "NhacCuaTui",
             "version": "1.0",
             "icon": "ota_apps/icons/com.nct.musiclite.png",
-            "plist": "ota_apps/com.nct.musiclite.plist"
+            "plist": "ota_apps/com.nct.musiclite.plist",
+            "show_on_guest": true,
+            "custom_tabs": [
+                "GUEST"
+            ]
         },
         {
             "name": "Nhạc Của Tui",
@@ -668,13 +708,21 @@
             "name": "foobar2000",
             "version": "1.0.33",
             "icon": "ota_apps/icons/com.foobar2000.mobile.png",
-            "plist": "ota_apps/com.foobar2000.mobile.plist"
+            "plist": "ota_apps/com.foobar2000.mobile.plist",
+            "show_on_guest": true,
+            "custom_tabs": [
+                "GUEST"
+            ]
         },
         {
             "name": "SoundWave",
             "version": "1.0",
             "icon": "CydiaIcon.png",
-            "plist": "ota_apps/com.soundwave.app.plist"
+            "plist": "ota_apps/com.soundwave.app.plist",
+            "show_on_guest": true,
+            "custom_tabs": [
+                "GUEST"
+            ]
         },
         {
             "name": "ZingMp3",
@@ -734,8 +782,10 @@
             "show_on_home": false,
             "show_on_guest": true,
             "custom_tabs": [
-                "GUEST"
-            ]
+                "GUEST",
+                "PRIVATE"
+            ],
+            "show_on_private": true
         },
         {
             "name": "Spotify",
@@ -745,8 +795,10 @@
             "show_on_home": true,
             "show_on_guest": true,
             "custom_tabs": [
-                "GUEST"
-            ]
+                "GUEST",
+                "PRIVATE"
+            ],
+            "show_on_private": true
         },
         {
             "name": "SoundCloud",
@@ -756,8 +808,10 @@
             "show_on_home": true,
             "show_on_guest": true,
             "custom_tabs": [
-                "GUEST"
-            ]
+                "GUEST",
+                "PRIVATE"
+            ],
+            "show_on_private": true
         },
         {
             "name": "SoundHound",
@@ -767,36 +821,55 @@
             "show_on_home": true,
             "show_on_guest": true,
             "custom_tabs": [
-                "GUEST"
-            ]
+                "GUEST",
+                "PRIVATE"
+            ],
+            "show_on_private": true
         },
         {
             "name": "Côn Bằng TV Ver 0.6.6",
             "version": "0.6.6",
             "icon": "ota_apps/icons/vn.conbangtv.legacy_0.6.6.png",
             "plist": "ota_apps/vn.conbangtv.legacy_0.6.6.plist",
-            "show_on_home": false
+            "show_on_home": false,
+            "hidden": true,
+            "show_on_private": true,
+            "custom_tabs": [
+                "PRIVATE"
+            ]
         },
         {
             "name": "TubeMini",
             "version": "1.5.2",
             "icon": "ota_apps/icons/vn.tubemini.io_1.5.2.png",
             "plist": "ota_apps/vn.tubemini.io_1.5.2.plist",
-            "show_on_home": false
+            "show_on_home": false,
+            "show_on_private": true,
+            "custom_tabs": [
+                "PRIVATE"
+            ]
         },
         {
             "name": "GramMusic",
             "version": "1.1.3",
             "icon": "ota_apps/icons/vn.grammusic.app_1.1.3.png",
             "plist": "ota_apps/vn.grammusic.app_1.1.3.plist",
-            "show_on_home": false
+            "show_on_home": false,
+            "show_on_private": true,
+            "custom_tabs": [
+                "PRIVATE"
+            ]
         },
         {
             "name": "Côn Bằng TV",
             "version": "0.6.9",
             "icon": "ota_apps/icons/vn.conbangtv.legacy_0.6.9.png",
             "plist": "ota_apps/vn.conbangtv.legacy_0.6.9.plist",
-            "show_on_home": false
+            "show_on_home": false,
+            "show_on_private": true,
+            "custom_tabs": [
+                "PRIVATE"
+            ]
         }
     ],
     "Hệ thống": [

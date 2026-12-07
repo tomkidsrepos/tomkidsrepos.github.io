@@ -13,6 +13,8 @@ var currentMainSection = 'apps'; // 'apps' | 'books' | 'comics' | 'movies' | 'wa
 
 var selectedApp = null;     // App đang chọn cho Action Sheet
 var audioPlayer = null;     // Thẻ Audio để phát nhạc chuông thử nghiệm
+var globalDefaultAuthor = 'Collected & uploaded by Tomkids Team';
+var homeSettingsLoaded = false;
 
 // LocalStorage Keys
 var STORAGE_USER_NAME = 'appvn_username';
@@ -176,7 +178,38 @@ function changeUserName() {
 /* ==========================================================================
    2. TẢI DỮ LIỆU TỪ ota_data.json (DÙNG XMLHttpRequest THAY CHO FETCH)
    ========================================================================== */
+function loadHomeSettings(callback) {
+    if (homeSettingsLoaded) {
+        if (typeof callback === 'function') callback();
+        return;
+    }
+    var xhr = new XMLHttpRequest();
+    xhr.open('GET', '../home_settings.json?t=' + (new Date()).getTime(), true);
+    xhr.onreadystatechange = function() {
+        if (xhr.readyState === 4) {
+            homeSettingsLoaded = true;
+            if (xhr.status === 200 || xhr.status === 0) {
+                try {
+                    var cfg = JSON.parse(xhr.responseText);
+                    if (cfg && typeof cfg.default_author === 'string') {
+                        var trimmed = cfg.default_author.replace(/^\s+|\s+$/g, '');
+                        if (trimmed) globalDefaultAuthor = trimmed;
+                    }
+                } catch(e) {}
+            }
+            if (typeof callback === 'function') callback();
+        }
+    };
+    xhr.send(null);
+}
+
 function loadOtaData() {
+    if (!homeSettingsLoaded) {
+        loadHomeSettings(function() {
+            loadOtaData();
+        });
+        return;
+    }
     var container = document.getElementById('app-list-container');
     var xhr = new XMLHttpRequest();
     // Thêm timestamp để tránh cache trình duyệt
@@ -223,6 +256,9 @@ function processAppData() {
                 plistUrl = 'https://tomkidsrepo.cloud/' + plistUrl;
             }
 
+            var customAuthor = (item.author && typeof item.author === 'string') ? item.author.replace(/^\s+|\s+$/g, '') : '';
+            var resolvedAuthor = customAuthor ? customAuthor : getAuthorFromName(item.name);
+
             var appObj = {
                 index: appCounter++,
                 name: item.name || 'Không rõ',
@@ -237,7 +273,7 @@ function processAppData() {
                 plist: plistUrl,
                 rating: 5,
                 ratingCount: Math.floor(Math.random() * 20) + 1,
-                author: getAuthorFromName(item.name),
+                author: resolvedAuthor,
                 size: (item.name ? (item.name.length * 3.5 + 4).toFixed(1) : '10.5') + ' MB'
             };
 
@@ -266,7 +302,7 @@ function getAuthorFromName(name) {
     if (name.indexOf('Zing') >= 0) return 'VNG Corp';
     if (name.indexOf('Contra') >= 0) return 'PunchBox';
     if (name.indexOf('Opera') >= 0) return 'Opera Software';
-    return 'Collected & uploaded by Tomkids Team';
+    return globalDefaultAuthor || 'Collected & uploaded by Tomkids Team';
 }
 
 /* ==========================================================================
