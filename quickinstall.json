@@ -111,5 +111,14 @@
     "added": "2026-11-27",
     "description": "Restores Spotify on iOS 2–12. Recommends Premium.",
     "note": "Fix đăng nhập Spotify"
+  },
+  {
+    "name": "Cài tweak Kzl Glass 27 for IOS6",
+    "package_id": "com.kzlvn.lqg27ios6",
+    "version": "1.0.6",
+    "source_repo": "https://tomkidsrepo.cloud",
+    "color": "green",
+    "added": "2026-12-07",
+    "description": "Giao diện IOS 27 cho iOS 6 của tác giả Phạm Văn Ninh"
   }
 ]

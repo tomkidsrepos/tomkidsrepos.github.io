@@ -1120,6 +1120,7 @@ function showAppAuthModal() {
         document.getElementById('app-auth-user').value = '';
         document.getElementById('app-auth-pass').value = '';
         document.getElementById('app-auth-err').style.display = 'none';
+        try { window.scrollTo(0, 0); } catch(e) {}
     }
 }
 
