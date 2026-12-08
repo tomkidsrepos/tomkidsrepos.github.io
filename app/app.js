@@ -1116,6 +1116,8 @@ function checkAppAuth(callback) {
 function showAppAuthModal() {
     var overlay = document.getElementById('app-auth-overlay');
     if (overlay) {
+        var fullH = Math.max(window.innerHeight || 480, document.documentElement.scrollHeight || 480, document.body.scrollHeight || 480);
+        overlay.style.minHeight = fullH + 'px';
         overlay.style.display = 'block';
         document.getElementById('app-auth-user').value = '';
         document.getElementById('app-auth-pass').value = '';

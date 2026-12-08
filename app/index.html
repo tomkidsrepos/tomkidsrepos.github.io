@@ -260,35 +260,30 @@
 
     <!-- TOAST THÔNG BÁO NHANH -->
         <!-- MODAL ĐĂNG NHẬP (DÀNH CHO TRUY CẬP TRỰC TIẾP /app/) -->
-    <div id="app-auth-overlay" style="display:none; position:absolute; top:0; left:0; width:100%; z-index:999999; text-align:center;">
-        <div style="position:fixed; top:0; left:0; width:100%; height:100%; background:rgba(15,23,42,0.96); z-index:1;"></div>
-        <div style="position:relative; z-index:2; padding:10px 0 30px 0;">
-            <div style="display:inline-block; background:#1e293b; width:90%; max-width:320px; padding:14px 14px; -webkit-border-radius:16px; border-radius:16px; border:2px solid #38bdf8; text-align:left; color:#f8fafc; -webkit-box-sizing:border-box; box-sizing:border-box; -webkit-box-shadow:0 10px 30px rgba(0,0,0,0.9); box-shadow:0 10px 30px rgba(0,0,0,0.9);">
-                <div style="text-align:center; margin-bottom:10px;">
-                    <div style="font-size:22px; line-height:1.1; margin-bottom:2px;">🔐</div>
-                    <h3 style="margin:0; font-size:16px; color:#38bdf8; font-weight:bold;">TOMKIDS APPSTORE</h3>
-                    <p style="margin:3px 0 0 0; font-size:11px; color:#94a3b8;">Nhập tài khoản để mở khóa kho ứng dụng</p>
+    <div id="app-auth-overlay" style="display:none; position:absolute; top:0; left:0; width:100%; min-height:100%; background:#0f172a; background:rgba(15,23,42,0.97); z-index:999999; text-align:center; padding:8px 0 40px 0; -webkit-box-sizing:border-box; box-sizing:border-box;">
+        <div style="display:inline-block; background:#1e293b; width:92%; max-width:320px; padding:12px 13px; -webkit-border-radius:14px; border-radius:14px; border:2px solid #38bdf8; text-align:left; color:#f8fafc; -webkit-box-sizing:border-box; box-sizing:border-box; -webkit-box-shadow:0 10px 30px rgba(0,0,0,0.9); box-shadow:0 10px 30px rgba(0,0,0,0.9);">
+            <div style="text-align:center; margin-bottom:8px;">
+                <h3 style="margin:0; font-size:15px; color:#38bdf8; font-weight:bold;">🔐 TOMKIDS APPSTORE</h3>
+                <p style="margin:2px 0 0 0; font-size:11px; color:#94a3b8;">Nhập tài khoản để mở khóa kho ứng dụng</p>
+            </div>
+            <div style="margin-bottom:7px;">
+                <label style="display:block; font-size:11.5px; color:#cbd5e1; margin-bottom:2px; font-weight:bold;">Tên đăng nhập:</label>
+                <input type="text" id="app-auth-user" placeholder="Nhập tên tài khoản" autocorrect="off" autocapitalize="none" style="width:100%; padding:7px 9px; -webkit-border-radius:8px; border-radius:8px; border:1px solid #475569; background:#0f172a; color:#fff; font-size:13px; -webkit-box-sizing:border-box; box-sizing:border-box; -webkit-user-select:text; user-select:text;">
+            </div>
+            <div style="margin-bottom:8px;">
+                <label style="display:block; font-size:11.5px; color:#cbd5e1; margin-bottom:2px; font-weight:bold;">Mật khẩu / Mã PIN:</label>
+                <input type="password" id="app-auth-pass" placeholder="Nhập mật khẩu" style="width:100%; padding:7px 9px; -webkit-border-radius:8px; border-radius:8px; border:1px solid #475569; background:#0f172a; color:#fff; font-size:13px; -webkit-box-sizing:border-box; box-sizing:border-box; -webkit-user-select:text; user-select:text;">
+            </div>
+            <div style="background:#0f172a; border:1px dashed #a855f7; -webkit-border-radius:9px; border-radius:9px; padding:7px 9px; margin-bottom:8px; font-size:11.5px; line-height:1.35; color:#e2e8f0;">
+                <div style="color:#d8b4fe; font-weight:bold;">🌟 Tài khoản Khách (Tab Guest): TK <b style="color:#38bdf8;">Guest</b> • MK <b style="color:#4ade80;">Tomkids</b></div>
+                <div style="margin-top:5px;">
+                    <button type="button" onclick="document.getElementById('app-auth-user').value='Guest'; document.getElementById('app-auth-pass').value='Tomkids';" style="background:#581c87; color:#f3e8ff; border:1px solid #9333ea; -webkit-border-radius:6px; border-radius:6px; padding:4px 9px; font-size:11px; font-weight:bold; cursor:pointer;">⚡ Điền nhanh tài khoản Guest</button>
                 </div>
-                <div style="margin-bottom:8px;">
-                    <label style="display:block; font-size:11.5px; color:#cbd5e1; margin-bottom:3px; font-weight:bold;">Tên đăng nhập:</label>
-                    <input type="text" id="app-auth-user" placeholder="Nhập tên tài khoản" autocorrect="off" autocapitalize="none" style="width:100%; padding:8px 10px; -webkit-border-radius:8px; border-radius:8px; border:1px solid #475569; background:#0f172a; color:#fff; font-size:13px; -webkit-box-sizing:border-box; box-sizing:border-box;">
-                </div>
-                <div style="margin-bottom:10px;">
-                    <label style="display:block; font-size:11.5px; color:#cbd5e1; margin-bottom:3px; font-weight:bold;">Mật khẩu / Mã PIN:</label>
-                    <input type="password" id="app-auth-pass" placeholder="Nhập mật khẩu" style="width:100%; padding:8px 10px; -webkit-border-radius:8px; border-radius:8px; border:1px solid #475569; background:#0f172a; color:#fff; font-size:13px; -webkit-box-sizing:border-box; box-sizing:border-box;">
-                </div>
-                <div style="background:#0f172a; border:1px dashed #a855f7; -webkit-border-radius:10px; border-radius:10px; padding:8px 10px; margin-bottom:10px; font-size:11.5px; line-height:1.4; color:#e2e8f0;">
-                    <div style="color:#d8b4fe; font-weight:bold; margin-bottom:2px;">🌟 Tài khoản Khách (Tab Guest):</div>
-                    <div>• TK: <b style="color:#38bdf8;">Guest</b> &nbsp;|&nbsp; MK: <b style="color:#4ade80;">Tomkids</b></div>
-                    <div style="margin-top:5px;">
-                        <button type="button" onclick="document.getElementById('app-auth-user').value='Guest'; document.getElementById('app-auth-pass').value='Tomkids';" style="background:#581c87; color:#f3e8ff; border:1px solid #9333ea; -webkit-border-radius:6px; border-radius:6px; padding:4px 9px; font-size:11px; font-weight:bold; cursor:pointer;">⚡ Điền nhanh tài khoản Guest</button>
-                    </div>
-                </div>
-                <div id="app-auth-err" style="display:none; color:#f87171; font-size:11.5px; margin-bottom:8px; text-align:center; font-weight:bold;"></div>
-                <div style="overflow:hidden;">
-                    <button type="button" onclick="window.location.href='../'" style="float:left; width:40%; padding:9px 0; background:#475569; color:#fff; border:none; -webkit-border-radius:10px; border-radius:10px; font-size:12.5px; font-weight:bold; cursor:pointer;">Về Trang Chủ</button>
-                    <button type="button" onclick="submitAppAuth()" style="float:right; width:56%; padding:9px 0; background:#22c55e; color:#fff; border:none; -webkit-border-radius:10px; border-radius:10px; font-size:13.5px; font-weight:bold; cursor:pointer;">Đăng Nhập 🚀</button>
-                </div>
+            </div>
+            <div id="app-auth-err" style="display:none; color:#f87171; font-size:11.5px; margin-bottom:7px; text-align:center; font-weight:bold;"></div>
+            <div style="overflow:hidden;">
+                <button type="button" onclick="window.location.href='../'" style="float:left; width:40%; padding:9px 0; background:#475569; color:#fff; border:none; -webkit-border-radius:9px; border-radius:9px; font-size:12.5px; font-weight:bold; cursor:pointer;">Về Trang Chủ</button>
+                <button type="button" onclick="submitAppAuth()" style="float:right; width:56%; padding:9px 0; background:#22c55e; color:#fff; border:none; -webkit-border-radius:9px; border-radius:9px; font-size:13.5px; font-weight:bold; cursor:pointer;">Đăng Nhập 🚀</button>
             </div>
         </div>
     </div>
