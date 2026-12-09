@@ -839,6 +839,13 @@
             "icon": "ota_apps/icons/cde.Hunter_1.2.2.png",
             "plist": "ota_apps/cde.Hunter_1.2.2.plist",
             "show_on_home": false
+        },
+        {
+            "name": "iFighter",
+            "version": "1.2",
+            "icon": "ota_apps/icons/com.epicforce.iFighter_1.2.png",
+            "plist": "ota_apps/com.epicforce.iFighter_1.2.plist",
+            "show_on_home": false
         }
     ],
     "Công Cụ": [
