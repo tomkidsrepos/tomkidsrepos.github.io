@@ -623,6 +623,13 @@
             "icon": "ota_apps/icons/com.rockstargames.gta3ios_1.3.13.png",
             "plist": "ota_apps/com.rockstargames.gta3ios_1.3.13.plist",
             "show_on_home": true
+        },
+        {
+            "name": "NOVA",
+            "version": "1.2.8",
+            "icon": "ota_apps/icons/com.gameloft.NOVA_1.2.8.png",
+            "plist": "ota_apps/com.gameloft.NOVA_1.2.8.plist",
+            "show_on_home": true
         }
     ],
     "Công Cụ": [
