@@ -832,6 +832,13 @@
             "icon": "ota_apps/icons/com.BoyAndWitch.WWIIAlone_1.3.png",
             "plist": "ota_apps/com.BoyAndWitch.WWIIAlone_1.3.plist",
             "show_on_home": false
+        },
+        {
+            "name": "Ancient Tribe",
+            "version": "1.2.2",
+            "icon": "ota_apps/icons/cde.Hunter_1.2.2.png",
+            "plist": "ota_apps/cde.Hunter_1.2.2.plist",
+            "show_on_home": false
         }
     ],
     "Công Cụ": [
