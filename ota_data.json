@@ -546,6 +546,20 @@
             "icon": "ota_apps/icons/com.rockstargames.gtachinatownwars_1.0.png",
             "plist": "ota_apps/com.rockstargames.gtachinatownwars_1.0.plist",
             "show_on_home": true
+        },
+        {
+            "name": "Gangstar2",
+            "version": "1.1.5",
+            "icon": "ota_apps/icons/com.gameloft.Gangstar2_1.1.5.png",
+            "plist": "ota_apps/com.gameloft.Gangstar2_1.1.5.plist",
+            "show_on_home": true
+        },
+        {
+            "name": "Hero Of Sparta",
+            "version": "1.30",
+            "icon": "ota_apps/icons/com.gameloft.HeroOfSparta_1.30.png",
+            "plist": "ota_apps/com.gameloft.HeroOfSparta_1.30.plist",
+            "show_on_home": true
         }
     ],
     "Công Cụ": [
