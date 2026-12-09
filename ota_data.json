@@ -920,6 +920,14 @@
             "plist": "ota_apps/vn.deplaocongnghe.depweather_1.2.1.plist",
             "show_on_home": false,
             "author": "Thong Le"
+        },
+        {
+            "name": "DepCheck",
+            "version": "1.0",
+            "icon": "ota_apps/icons/vn.deplaocongnghe.depcheck_1.0.png",
+            "plist": "ota_apps/vn.deplaocongnghe.depcheck_1.0.plist",
+            "show_on_home": false,
+            "author": "Thông Lê"
         }
     ],
     "Jailbreak": [
