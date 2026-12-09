@@ -532,6 +532,20 @@
             "icon": "ota_apps/icons/com.glu.deerhunt2_2.10.0.png",
             "plist": "ota_apps/com.glu.deerhunt2_2.10.0.plist",
             "show_on_home": true
+        },
+        {
+            "name": "FIFA 10",
+            "version": "1.0.1",
+            "icon": "ota_apps/icons/com.ea.fifa10.bv_1.0.1.png",
+            "plist": "ota_apps/com.ea.fifa10.bv_1.0.1.plist",
+            "show_on_home": true
+        },
+        {
+            "name": "GTA: CTW",
+            "version": "1.0",
+            "icon": "ota_apps/icons/com.rockstargames.gtachinatownwars_1.0.png",
+            "plist": "ota_apps/com.rockstargames.gtachinatownwars_1.0.plist",
+            "show_on_home": true
         }
     ],
     "Công Cụ": [
