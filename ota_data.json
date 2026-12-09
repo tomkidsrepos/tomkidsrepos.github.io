@@ -619,6 +619,13 @@
             "icon": "ota_apps/icons/com.appstore.vn_4.4.1.png",
             "plist": "ota_apps/com.appstore.vn_4.4.1.plist",
             "show_on_home": true
+        },
+        {
+            "name": "OldSend",
+            "version": "2.0",
+            "icon": "ota_apps/icons/com.lihaoyun6.oldsend_2.0.png",
+            "plist": "ota_apps/com.lihaoyun6.oldsend_2.0.plist",
+            "show_on_home": true
         }
     ],
     "Giải Trí": [
