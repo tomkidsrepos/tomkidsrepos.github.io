@@ -846,6 +846,13 @@
             "icon": "ota_apps/icons/com.epicforce.iFighter_1.2.png",
             "plist": "ota_apps/com.epicforce.iFighter_1.2.plist",
             "show_on_home": false
+        },
+        {
+            "name": "iQuarium",
+            "version": "1.0",
+            "icon": "ota_apps/icons/pl.idreams.iQuarium_1.0.png",
+            "plist": "ota_apps/pl.idreams.iQuarium_1.0.plist",
+            "show_on_home": false
         }
     ],
     "Công Cụ": [
