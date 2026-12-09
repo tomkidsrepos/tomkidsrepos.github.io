@@ -602,6 +602,20 @@
             "icon": "ota_apps/icons/com.sega.sjump_1.1.png",
             "plist": "ota_apps/com.sega.sjump_1.1.plist",
             "show_on_home": true
+        },
+        {
+            "name": "SpidermanFREE",
+            "version": "1.0.1",
+            "icon": "ota_apps/icons/com.gameloft.SpidermanFREEEU_1.0.1.png",
+            "plist": "ota_apps/com.gameloft.SpidermanFREEEU_1.0.1.plist",
+            "show_on_home": true
+        },
+        {
+            "name": "Transformers",
+            "version": "1.0.0",
+            "icon": "ota_apps/icons/com.ea.transformers3.inc_1.0.0.png",
+            "plist": "ota_apps/com.ea.transformers3.inc_1.0.0.plist",
+            "show_on_home": true
         }
     ],
     "Công Cụ": [
