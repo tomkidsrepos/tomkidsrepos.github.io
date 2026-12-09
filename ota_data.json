@@ -560,6 +560,48 @@
             "icon": "ota_apps/icons/com.gameloft.HeroOfSparta_1.30.png",
             "plist": "ota_apps/com.gameloft.HeroOfSparta_1.30.plist",
             "show_on_home": true
+        },
+        {
+            "name": "IronMan2",
+            "version": "1.0.3",
+            "icon": "ota_apps/icons/com.gameloft.IronMan2_1.0.3.png",
+            "plist": "ota_apps/com.gameloft.IronMan2_1.0.3.plist",
+            "show_on_home": true
+        },
+        {
+            "name": "PES2010",
+            "version": "2.0",
+            "icon": "ota_apps/icons/com.konami.PES2010_2.0.png",
+            "plist": "ota_apps/com.konami.PES2010_2.0.plist",
+            "show_on_home": true
+        },
+        {
+            "name": "PES2011",
+            "version": "1.2.0",
+            "icon": "ota_apps/icons/com.konami-europe.pes2011_1.2.0.png",
+            "plist": "ota_apps/com.konami-europe.pes2011_1.2.0.plist",
+            "show_on_home": true
+        },
+        {
+            "name": "RF09",
+            "version": "1.5.7",
+            "icon": "ota_apps/icons/com.hip.646_1.5.7.png",
+            "plist": "ota_apps/com.hip.646_1.5.7.plist",
+            "show_on_home": true
+        },
+        {
+            "name": "Sandstorm",
+            "version": "1.0.7",
+            "icon": "ota_apps/icons/com.gameloft.Sandstorm_1.0.7.png",
+            "plist": "ota_apps/com.gameloft.Sandstorm_1.0.7.plist",
+            "show_on_home": true
+        },
+        {
+            "name": "Sonic Jump",
+            "version": "1.1",
+            "icon": "ota_apps/icons/com.sega.sjump_1.1.png",
+            "plist": "ota_apps/com.sega.sjump_1.1.plist",
+            "show_on_home": true
         }
     ],
     "Công Cụ": [
