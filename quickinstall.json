@@ -143,5 +143,15 @@
     "ios_range": "IOS 6",
     "description": "Cài nhanh tổng hợp các tweak của nhiều tác giả nổi tiếng (Cao Minh; Phạm Văn Ninh; Thông Lê; ...): Theme IOS 27; Roza; DepWeather; Grammusic; Tubemini; Con Bang TV; Tiktak+; Fix FB; Fix AppStore; ....",
     "note": "ⓘ Tweak tổng hợp thập cẩm hầm bà làng của nhiều tác giả nên có thể gây xung đột, nghịch ngọm vọc vạch thì hãy thử nhé. Không chịu trách nhiệm nếu gây lỗi :D"
+  },
+  {
+    "name": "Weather 27 Tomkids",
+    "description": "Test cài thời tiết",
+    "package_id": "vn.tomkids.weather27",
+    "version": "1.0.0",
+    "source_repo": "https://drive.google.com",
+    "ios_range": "6.1.3",
+    "color": "green",
+    "added": "2026-12-11"
   }
 ]
