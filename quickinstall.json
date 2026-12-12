@@ -145,13 +145,12 @@
     "note": "ⓘ Tweak tổng hợp thập cẩm hầm bà làng của nhiều tác giả nên có thể gây xung đột, nghịch ngọm vọc vạch thì hãy thử nhé. Không chịu trách nhiệm nếu gây lỗi :D"
   },
   {
-    "name": "Weather 27 Tomkids",
-    "description": "Test cài thời tiết",
+    "name": "Cài tweak Thời tiết 27",
     "package_id": "vn.tomkids.weather27",
-    "version": "1.0.0",
-    "source_repo": "https://drive.google.com",
-    "ios_range": "6.1.3",
+    "version": "1.0.0-1+debug",
+    "source_repo": "https://tomkidsrepo.cloud",
     "color": "green",
-    "added": "2026-12-11"
+    "added": "2026-12-12",
+    "description": "Đang Thử nghiệm - Ung dung thoi tiet kieu IOS 27 cho IOS 6"
   }
 ]
