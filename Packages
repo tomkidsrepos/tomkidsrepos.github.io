@@ -933,6 +933,23 @@ Icon: https://tomkidsrepo.cloud/CydiaIcon.png?v=2
 Name: WeePreferenceLoader
 Sponsor: ModMyi.com <http://modmyi.com/forums/index.php?styleid=31>
 
+Package: com.aronsz26.appleidfix
+Version: 1.0~beta2-1
+Architecture: iphoneos-arm
+Maintainer: aronsz26
+Installed-Size: 940
+Depends: mobilesubstrate, preferenceloader, firmware (>= 6.0), firmware (<< 7.0)
+Filename: package_repo_A1/com.aronsz26.appleidfix_1.0~beta2-1_iphoneos-arm.deb
+Size: 454804
+MD5sum: d4c6096fe1c0df2f57f762d8f6b25c00
+SHA1: fd8156f0c340f31a667cf011cc254c15233c59f6
+SHA256: 0e1a532f51500df57c50d42b1c5ad52217b81907f45b1e669e18cf9813f5539c
+Section: Tweaks
+Description: Sign in to iCloud, iMessage, Game Center and the App Store again on iOS 6.
+Author: aronsz26
+Icon: https://tomkidsrepo.cloud/CydiaIcon.png?v=2
+Name: AppleIDFix Classic
+
 Package: com.autopear.installipa
 Version: 3.4.1-1
 Architecture: iphoneos-arm
@@ -4681,6 +4698,23 @@ Description: TikTok app fix for Low iOS
 Author: Fix by TuanEm
 Icon: https://tomkidsrepo.cloud/CydiaIcon.png?v=2
 Name: TikTok Fix
+
+Package: tomkids.youtube1.2.1.fix
+Version: 1.2.1
+Architecture: iphoneos-arm
+Maintainer: Tomkids
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 5.0), firmware (<< 11.0)
+Filename: package_repo_A1/tomkids.youtube1.2.1.fix_1.2.1_iphoneos-arm.deb
+Size: 14385966
+MD5sum: 128fc235ef4fc05f996f89ece22d1b66
+SHA1: 011e1c5e096e1cf74f89047a6e5801ff0aeb2bf7
+SHA256: ebc0613a5dce77da38623e3d7bd3ad7b0de1ce4977799c9bae5ffa5cfd94f248
+Section: Tinh chỉnh
+Description: Cai Youtube 1.2.1 va Tubereplaces 2.1 fix chay nen
+ Cai Youtube 1.2.1 va Tubereplaces 2.1 fix chay nen
+Author: Tomkids
+Icon: https://tomkidsrepo.cloud/CydiaIcon.png?v=2
+Name: Tomkids Youtube 1.2.1 Fix chay nen
 
 Package: tomkids.youtube2.0.0
 Version: 2.0.0
