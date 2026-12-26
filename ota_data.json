@@ -1335,6 +1335,13 @@
             "icon": "ota_apps/icons/com.staturnz.socket_1.3.png",
             "plist": "ota_apps/com.staturnz.socket_1.3.plist",
             "show_on_home": true
+        },
+        {
+            "name": "Safe Shutdown",
+            "version": "1.0",
+            "icon": "ota_apps/icons/com.kurrt.safeshutdownapp_1.0.png",
+            "plist": "ota_apps/com.kurrt.safeshutdownapp_1.0.plist",
+            "show_on_home": true
         }
     ]
 }
