@@ -28,7 +28,7 @@
     "ios_range": "iOS 5-10",
     "color": "green",
     "added": "2026-09-29",
-    "hidden": false
+    "hidden": true
   },
   {
     "name": "Cài tweak GSAPort - Fix đăng nhập iCloud",
