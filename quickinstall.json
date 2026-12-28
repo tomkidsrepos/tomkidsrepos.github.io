@@ -106,16 +106,6 @@
     "hidden": true
   },
   {
-    "name": "Cài tweak Euphora (Fix Spotifix)",
-    "package_id": "codes.wilma24.spotifix",
-    "version": "0.1.48-1",
-    "source_repo": "https://tomkidsrepo.cloud",
-    "color": "green",
-    "added": "2026-11-27",
-    "description": "Restores Spotify on iOS 2–12. Recommends Premium.",
-    "note": "Fix đăng nhập Spotify"
-  },
-  {
     "name": "Cài tweak Tomkids Youtube 1.2.1 Fix chạy nền",
     "package_id": "tomkids.youtube1.2.1.fix",
     "version": "1.2.1",
@@ -124,6 +114,16 @@
     "added": "2026-12-15",
     "description": "Cài Youtube 1.2.1 va Tubereplaces 2.1 chạy nền fix lỗi",
     "note": "Nhớ thêm nguồn Tomkids vào Cydia trước nhé"
+  },
+  {
+    "name": "Cài tweak Euphora (Fix Spotifix)",
+    "package_id": "codes.wilma24.spotifix",
+    "version": "0.1.48-1",
+    "source_repo": "https://tomkidsrepo.cloud",
+    "color": "green",
+    "added": "2026-11-27",
+    "description": "Restores Spotify on iOS 2–12. Recommends Premium.",
+    "note": "Fix đăng nhập Spotify"
   },
   {
     "name": "Cài tweak Kzl Glass 27 for IOS6",
