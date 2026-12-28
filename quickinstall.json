@@ -152,7 +152,8 @@
     "source_repo": "https://tomkidsrepo.cloud",
     "color": "green",
     "added": "2026-12-12",
-    "description": "Đang Thử nghiệm - Ung dung thoi tiet kieu IOS 27 cho IOS 6"
+    "description": "Đang Thử nghiệm - Ung dung thoi tiet kieu IOS 27 cho IOS 6",
+    "hidden": true
   },
   {
     "name": "Cài tweak Tomkids Youtube 1.2.1 Fix chạy nền",
