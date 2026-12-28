@@ -116,16 +116,6 @@
     "note": "Fix đăng nhập Spotify"
   },
   {
-    "name": "Cài tweak Kzl Glass 27 for IOS6",
-    "package_id": "com.kzlvn.lqg27ios6",
-    "version": "1.0.6",
-    "source_repo": "https://tomkidsrepo.cloud",
-    "color": "green",
-    "added": "2026-12-07",
-    "description": "Giao diện IOS 27 cho iOS 6 của tác giả Phạm Văn Ninh",
-    "hidden": true
-  },
-  {
     "name": "Cài tweak Tomkids Youtube 1.2.1 Fix chạy nền",
     "package_id": "tomkids.youtube1.2.1.fix",
     "version": "1.2.1",
@@ -134,6 +124,16 @@
     "added": "2026-12-15",
     "description": "Cài Youtube 1.2.1 va Tubereplaces 2.1 chạy nền fix lỗi",
     "note": "Nhớ thêm nguồn Tomkids vào Cydia trước nhé"
+  },
+  {
+    "name": "Cài tweak Kzl Glass 27 for IOS6",
+    "package_id": "com.kzlvn.lqg27ios6",
+    "version": "1.0.6",
+    "source_repo": "https://tomkidsrepo.cloud",
+    "color": "green",
+    "added": "2026-12-07",
+    "description": "Giao diện IOS 27 cho iOS 6 của tác giả Phạm Văn Ninh",
+    "hidden": true
   },
   {
     "name": "Cài tweak Giao diện IOS27 cho IOS6",
