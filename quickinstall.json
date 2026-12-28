@@ -146,16 +146,6 @@
     "note": "ⓘ Tweak tổng hợp thập cẩm hầm bà làng của nhiều tác giả nên có thể gây xung đột, nghịch ngọm vọc vạch thì hãy thử nhé. Không chịu trách nhiệm nếu gây lỗi :D"
   },
   {
-    "name": "Cài tweak Thời tiết 27",
-    "package_id": "vn.tomkids.weather27",
-    "version": "1.0.0-1+debug",
-    "source_repo": "https://tomkidsrepo.cloud",
-    "color": "green",
-    "added": "2026-12-12",
-    "description": "Đang Thử nghiệm - Ung dung thoi tiet kieu IOS 27 cho IOS 6",
-    "hidden": true
-  },
-  {
     "name": "Cài tweak Tomkids Youtube 1.2.1 Fix chạy nền",
     "package_id": "tomkids.youtube1.2.1.fix",
     "version": "1.2.1",
@@ -164,5 +154,15 @@
     "added": "2026-12-15",
     "description": "Cài Youtube 1.2.1 va Tubereplaces 2.1 chạy nền fix lỗi",
     "note": "Nhớ thêm nguồn Tomkids vào Cydia trước nhé"
+  },
+  {
+    "name": "Cài tweak Thời tiết 27",
+    "package_id": "vn.tomkids.weather27",
+    "version": "1.0.0-1+debug",
+    "source_repo": "https://tomkidsrepo.cloud",
+    "color": "green",
+    "added": "2026-12-12",
+    "description": "Đang Thử nghiệm - Ung dung thoi tiet kieu IOS 27 cho IOS 6",
+    "hidden": true
   }
 ]
