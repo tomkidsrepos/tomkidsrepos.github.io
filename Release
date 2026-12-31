@@ -1,17 +1,17 @@
-Date: Thu, 31 Dec 2026 03:17:15 +0000
+Date: Thu, 31 Dec 2026 11:47:48 +0000
 MD5Sum:
- 07f5efefaf23d335928fb1d8974f0664          1146891 Packages
- 4933bc8aba9b6e9daa5a825ceae4784f           243258 Packages.bz2
- 6a8bd2918f3bb9dac0320a29c7a7b988               38 Release
+ 49e239034b61c873b75d730454cc289d          1146891 Packages
+ bf54ee7a77f4b1653567578c1a444f36           243223 Packages.bz2
+ 575a601976f2c3cd7cc57c94fb755e2f               38 Release
 SHA1:
- d425b3f022e27c3be6891625d483f9a9e3707734          1146891 Packages
- edfb38b1732e6b2551abc826d721ef0ddfa4e73f           243258 Packages.bz2
- d3cbf2e521844e2c3e5db13398b705d1d467fee1               38 Release
+ 4191c64fafd2578a7ed70c0392a51ffc7b0758a6          1146891 Packages
+ 7e9efe9a782c5d323b565dbe4f64793d7fd2fdcf           243223 Packages.bz2
+ ecbf76da0c11cb755059be3eae231e147c57a1fb               38 Release
 SHA256:
- 4cee9073b5a39c11cabd3eefa98fe8d46567eeae4a0d91ef6d04fdc4e0286a3b          1146891 Packages
- 3fa6339290f2105a6cef622f4a6b1c2c5138e320fe37aa6fd4fbd405ecdd8785           243258 Packages.bz2
- e2e6ad1b96f42e549c572a930284ea6fc625f8fa3e3702b32e3e215ac33edb7d               38 Release
+ 8f7d6825da51affb97fa4cf8bf0550953b76c63e21e10e729c0165a0cb71b7dc          1146891 Packages
+ abc341b34d92deda407bfc2f0e2418977ae18f376487a1f106f82cb1e7b622eb           243223 Packages.bz2
+ fe2ff42e01362569b562b4a65decd1e47ad9ecdd60c2dc8e6e25f4abc3133aba               38 Release
 SHA512:
- 3a59b29346bb6dcc49d64b602463d1bb3e48ebb2aae0043f71a34e68bb9eccfbdca5b5f81ee8126beec3a4c73e3e48b683ebae773a4e780ed85360b23a8b3b2d          1146891 Packages
- 283ddb1388c9d16d9d4cd152f14d7c34e83b4eb4d14bf62700e24fe448c6012699b896ebb18b3bc48dc1b8d1f8e143ea5a1a0e0c6e74d7fbdf40df2b6fa64bb2           243258 Packages.bz2
- a12eadfd4caba95165321b341adf86e197ccdcbce431992a861fc8710dbfd2a11a5947b0577637a7f5de1c6724e46d5e0c38f0b4c1c29820636ac7ac7eafc6f0               38 Release
+ 1793c44a6a632f886cab2d89638ef2b91be2e9e46ce2005ff900535adef6f6511f276c445c960a00b27bd68671ce4fda6c306cece8f2efe09d86be6584a0e016          1146891 Packages
+ 3fae471f202b2b8159cb73f4a0b218eb146df5e114ab8f98c3bd40fbdcfc4bc90f923526cf39d6e2ffe6e4bfa13f484336ed09efaee7f9fd94f2bbbb3fcab12e           243223 Packages.bz2
+ 6e8b277aff5f8ae2ca01c9e92759f3e7c1c9f64f038f796fbaa5fb708177caa41973cf924b6f722b05581906eab9361507e46b55c049ef7561a81d507e34fb86               38 Release
